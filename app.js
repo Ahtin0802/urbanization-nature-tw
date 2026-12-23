@@ -76,6 +76,42 @@ const pdfWaterbirds = [
 
 const rareTaiwanBirds = [
   {
+    name: "斑鶲（大迷鳥）",
+    sci: "Muscicapa striata",
+    category: "novdec2026",
+    tag: "2026.11 睽違 18 年",
+    img: "images/spotted_flycatcher.jpg",
+    desc: "2026 年 11 月初由福爾摩沙野鳥保育協會鳥友於<mark class='hl-yellow'>宜蘭蘇澳頂寮</mark>拍下，繼 2008 年 10 月金山清水濕地後，<mark class='hl-pink'>相隔 18 年首度再被記錄</mark>的超級大迷鳥。",
+    meta: "地點：宜蘭蘇澳頂寮 · 2026 年 11 月鳥友群爆紅"
+  },
+  {
+    name: "白額雁",
+    sci: "Anser albifrons",
+    category: "novdec2026",
+    tag: "2026.12 群聚 15 隻",
+    img: "images/greater_white_fronted_goose.jpg",
+    desc: "2026 年 12 月中旬現身<mark class='hl-yellow'>高雄茄萣濕地</mark>荷花池水域，一次迎來 <mark class='hl-pink'>15 隻</mark>稀有冬候鳥白額雁成群覓食，相當難得，成為年底南台灣賞鳥亮點。",
+    meta: "地點：高雄茄萣濕地 · 2026 年 12 月最新鳥訊"
+  },
+  {
+    name: "田鵐",
+    sci: "Emberiza rustica",
+    category: "novdec2026",
+    tag: "2026.12 稀有嬌客",
+    img: "images/rustic_bunting.jpg",
+    desc: "配合 2026 年 12 月 12 日「香山濕地水鳥季」，鳥友於<mark class='hl-yellow'>新竹金城湖</mark>湖中島與周邊農田記錄到稀有冬候／過境鳥種田鵐（同區並見灰澤鵟巡弋與黑面琵鷺）。",
+    meta: "地點：新竹金城湖／香山濕地 · 2026 年 12 月紀錄"
+  },
+  {
+    name: "赤頸鶇",
+    sci: "Turdus ruficollis",
+    category: "novdec2026",
+    tag: "2026.10 都會公園首筆",
+    img: "images/red_throated_thrush.jpg",
+    desc: "典型的都市公園過境迷鳥！2026 年 10 月底於<mark class='hl-yellow'>台中都會公園</mark>首次被記錄到，吸引中部鳥友熱烈追拍，展現都市綠島對過境鳥的重要性。",
+    meta: "地點：台中都會公園 · 都市公園首次過境紀錄"
+  },
+  {
     name: "遺鷗",
     sci: "Ichthyaetus relictus",
     category: "vagrant",
@@ -235,10 +271,10 @@ const shortAnswerData = [
     answer: "「難民」是因戰爭或災害（如俄烏戰爭、越戰）對安全感到擔憂而被迫非志願離開家鄉；「尋求庇護者」多為逃離政治或宗教壓迫；「勞工移民」受母國低薪推力與他國高薪拉力移動；「無證移民」則是未取得有效授權或持護照逾期居留者。講義特別強調：難民與勞工移民有可能是無證移民，但尋求庇護者通常不太可能非法待在移入國。另據環境資訊中心（2024.12.16），2021 年波蘭在白俄羅斯邊界強化鐵絲網圍牆阻擋上萬名移民進入歐盟，同時也阻斷了野生動物的天然遷徙通道。"
   },
   {
-    tag: "題目 12 · 2026 台灣稀有過境鳥增補",
-    q: "12. 《2026 年臺灣鳥類名錄》達成什麼里程碑？請舉出至少三種近年（2025–2026）在台灣出現的稀有過境鳥、迷鳥或創紀錄遷徙鳥類。",
-    keywords: "<mark class='hl-pink'>90 科 703 種（首度突破 700 種、新增 21 種）</mark>、<mark class='hl-green'>遺鷗（2026.01 台南第 5 筆）</mark>、<mark class='hl-green'>冠鷿鷈（台東卑南溪）</mark>、<mark class='hl-green'>斑臉海番鴨／楔尾鷗／灰面鵟鷹 16.2 萬隻</mark>",
-    answer: "中華民國野鳥學會於 2026 年 5 月公布《2026 年臺灣鳥類名錄》，新增 21 種鳥類，使台灣總鳥種數達 90 科 703 種，首度突破 700 種大關。近期重要紀錄包含：(1) 遺鷗（IUCN 易危）：2026 年 1 月現蹤台南將軍鹽田，為台灣第 5 筆紀錄；(2) 冠鷿鷈：2026 年 2 月罕見現身台東卑南溪濕地；(3) 2026 名錄新納入的斑臉海番鴨、楔尾鷗、納茲卡鰹鳥、綠喉蜂虎與白燕鷗；以及 2026 年 10 月墾丁秋季過境突破 16.2 萬隻創 38 年新高的灰面鵟鷹。"
+    tag: "題目 12 · 2026 台灣稀有過境鳥與 11–12 月鳥訊",
+    q: "12. 《2026 年臺灣鳥類名錄》達成什麼里程碑？請舉出 2026 年（特別是 11–12 月）在台灣與都市公園出現的稀有過境鳥或迷鳥紀錄。",
+    keywords: "<mark class='hl-pink'>90 科 703 種（新增 21 種）</mark>、<mark class='hl-green'>斑鶲（11月宜蘭，睽違18年）</mark>、<mark class='hl-green'>白額雁（12月茄萣15隻）</mark>、<mark class='hl-green'>田鵐（12月金城湖）</mark>、<mark class='hl-green'>赤頸鶇（台中都會公園首筆）</mark>、<mark class='hl-green'>遺鷗（台南第5筆）</mark>",
+    answer: "中華民國野鳥學會於 2026 年 5 月公布《2026 年臺灣鳥類名錄》，新增 21 種鳥類，達 90 科 703 種，首度突破 700 種大關。近期代表紀錄包括：(1) 斑鶲：2026 年 11 月初現身宜蘭蘇澳頂寮，睽違 18 年再現蹤的大迷鳥；(2) 白額雁：12 月中旬 15 隻成群造訪高雄茄萣濕地；(3) 田鵐：12 月現蹤新竹金城湖／香山濕地；(4) 赤頸鶇：2026 年 10 月台中都會公園首度記錄的都市過境迷鳥；以及 1 月台南將軍鹽田第 5 筆的「遺鷗」與 10 月墾丁破 16.2 萬隻的「灰面鵟鷹」。"
   }
 ];
 
@@ -280,7 +316,7 @@ function renderRareBirds(filter) {
   const list = filter === "all"
     ? rareTaiwanBirds
     : rareTaiwanBirds.filter(b => b.category === filter);
-  container.innerHTML = list.map(item => createSpeciesCard(item, item.category === "vagrant")).join("");
+  container.innerHTML = list.map(item => createSpeciesCard(item, item.category === "vagrant" || item.category === "novdec2026")).join("");
 }
 
 document.querySelectorAll(".filter-btn").forEach(btn => {
