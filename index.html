@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261224-4" />
+  <link rel="stylesheet" href="styles.css?v=20261224-5" />
 </head>
 <body>
   <header class="site-header">
@@ -122,12 +122,22 @@
               </div>
             </div>
             <div class="compare-vs">VS</div>
-            <div class="compare-item">
-              <img src="images/swan_goose.jpg" alt="鴻雁 Anser cygnoides" loading="lazy" />
+            <div class="compare-item compare-item-dual">
+              <div class="dual-compare-imgs">
+                <figure class="dual-fig">
+                  <img src="images/swan_goose.jpg" alt="鴻雁 Anser cygnoides（野生祖先，嘴基平順）" loading="lazy" />
+                  <figcaption><strong>鴻雁</strong>（嘴基平順）</figcaption>
+                </figure>
+                <span class="dual-vs" aria-hidden="true">vs</span>
+                <figure class="dual-fig">
+                  <img src="images/chinese_goose.jpg" alt="亞洲家鵝（額部明顯隆起額瘤）" loading="lazy" />
+                  <figcaption><strong>家鵝</strong>（額部明顯額瘤）</figcaption>
+                </figure>
+              </div>
               <div>
                 <span class="pill pill-outline">亞洲鵝祖先（P.1）</span>
                 <h4><mark class="hl-green">亞洲鵝：鴻雁 vs. 家鵝</mark>（<em>Anser cygnoides</em>）</h4>
-                <p>筆記手繪比較（綠色箭頭指額部）：<strong>鴻雁</strong>嘴基平順；馴化後的<strong>家鵝</strong><mark class="hl-pink">額部有明顯隆起的額瘤</mark>，頸部與體態更為圓胖。</p>
+                <p>筆記手繪比較（綠色箭頭指額部）：<strong>鴻雁</strong>（左）嘴基平順無突起；馴化後的<strong>家鵝</strong>（右）<mark class="hl-pink">額部有明顯隆起的額瘤</mark>，頸部與體態更為圓胖。</p>
               </div>
             </div>
           </div>
@@ -544,6 +554,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=20261224-4"></script>
+  <script src="app.js?v=20261224-5"></script>
 </body>
 </html>
