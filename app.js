@@ -112,6 +112,87 @@ const rareTaiwanBirds = [
     meta: "地點：台中都會公園 · 都市公園首次過境紀錄"
   },
   {
+    name: "烏鶇（黑鶇）",
+    sci: "Turdus merula",
+    category: "novdec2026",
+    tag: "11–12 月 都市過境／冬候",
+    img: "images/common_blackbird.jpg",
+    desc: "11–12 月常見於都市公園草地與樹林底層，雄鳥<mark class='hl-green'>全身漆黑、黃嘴、黃眼圈</mark>；雌鳥羽色偏暗褐，是秋冬相當容易觀察到的鶇科鳥類。",
+    meta: "棲地：都市公園草地 · 11–12 月冬候／過境鳥"
+  },
+  {
+    name: "烏灰鶇",
+    sci: "Turdus cardis",
+    category: "novdec2026",
+    tag: "11–12 月 都市過境／冬候",
+    img: "images/japanese_thrush.jpg",
+    desc: "雄鳥頭胸漆黑、腹部白色並布滿<mark class='hl-green'>黑色點狀斑紋</mark>；喜歡在公園密林落葉層翻找蚯蚓與昆蟲，常見於大安森林公園、植物園與野柳。",
+    meta: "棲地：密林落葉層 · 11–12 月常見過境鶇科"
+  },
+  {
+    name: "斑點鶇（斑鶇）",
+    sci: "Turdus eunomus",
+    category: "novdec2026",
+    tag: "11–12 月 都市過境／冬候",
+    img: "images/dusky_thrush.jpg",
+    desc: "具明顯白色眉線、栗褐色翼斑，胸腹佈滿<mark class='hl-green'>深褐色魚鱗／斑點狀羽紋</mark>，是秋冬台灣平原、草地與公園常見的過境及度冬鶇科。",
+    meta: "棲地：公園開闊草地與農田 · 11–12 月冬候鳥"
+  },
+  {
+    name: "赤腹鶇",
+    sci: "Turdus chrysolaus",
+    category: "novdec2026",
+    tag: "11–12 月 都市過境／冬候",
+    img: "images/brown_headed_thrush.jpg",
+    desc: "兩脅與腹部呈現明顯<mark class='hl-green'>橘紅色／磚紅色</mark>、頭背橄褐色，是 11–12 月台灣都市公園、校園與低海拔樹林最常見的過境與冬候鳥之一。",
+    meta: "棲地：公園樹林與草地 · 11–12 月普遍冬候鳥"
+  },
+  {
+    name: "日本歌鴝",
+    sci: "Larvivora akahige",
+    category: "novdec2026",
+    tag: "11–12 月 稀有過境鳥",
+    img: "images/japanese_robin.jpg",
+    desc: "日本三鳴鳥之一，頭至胸背呈亮麗<mark class='hl-green'>橘紅色</mark>，棲息於隱蔽的森林底層與竹林灌叢，秋冬過境期常吸引鳥友於野柳、植物園等地靜候觀察。",
+    meta: "棲地：林下陰暗灌叢 · 11–12 月稀有過境／冬候鳥"
+  },
+  {
+    name: "藍尾鴝",
+    sci: "Tarsiger cyanurus",
+    category: "novdec2026",
+    tag: "11–12 月 過境／冬候鳥",
+    img: "images/red_flanked_bluetail.jpg",
+    desc: "不論雌雄皆有顯著的<mark class='hl-green'>藍色尾羽與橘色兩脅</mark>；雄鳥成鳥背面更是耀眼的寶藍色，冬季常停棲在森林步道邊或山區／公園灌木。",
+    meta: "棲地：步道灌木與林緣 · 11–12 月常見冬候鳥"
+  },
+  {
+    name: "灰澤鵟",
+    sci: "Circus cyaneus",
+    category: "novdec2026",
+    tag: "11–12 月 濕地猛禽",
+    img: "images/hen_harrier.jpg",
+    desc: "台灣冬季濕地與草澤的指標猛禽，飛行時<mark class='hl-green'>腰部有顯著白斑（白腰）</mark>，喜歡低空貼地巡弋搜尋鼠類與小鳥，雄鳥呈淡灰白色、雌鳥褐色。",
+    meta: "棲地：濕地與草澤 · 11–12 月稀有冬候猛禽"
+  },
+  {
+    name: "東方澤鵟",
+    sci: "Circus spilonotus",
+    category: "novdec2026",
+    tag: "11–12 月 濕地猛禽（澤鵟二號）",
+    img: "images/eastern_marsh_harrier.jpg",
+    desc: "台灣冬季最常與灰澤鵟並稱的<mark class='hl-pink'>另一種澤鵟</mark>！體型略大，常盤旋或低飛於關渡、金城湖、蘭陽平原與南部濕地蘆葦叢，雄鳥黑褐背白腹對比鮮明。",
+    meta: "棲地：大面積濕地與蘆葦叢 · 11–12 月冬候猛禽"
+  },
+  {
+    name: "花澤鵟",
+    sci: "Circus melanoleucos",
+    category: "novdec2026",
+    tag: "11–12 月 罕見澤鵟補充",
+    img: "images/pied_harrier.jpg",
+    desc: "台灣另一種極少見的澤鵟屬猛禽（稀有過境／冬候鳥），雄鳥呈極具辨識度的<mark class='hl-green'>黑白花色對比</mark>（黑頭胸背搭配雪白腹部與灰翼）。",
+    meta: "棲地：開闊農田與濕地 · 罕見過境／冬候猛禽"
+  },
+  {
     name: "遺鷗",
     sci: "Ichthyaetus relictus",
     category: "vagrant",
